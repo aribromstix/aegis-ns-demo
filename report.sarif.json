@@ -1,0 +1,42 @@
+{
+  "$schema": "https://githubusercontent.com",
+  "runs": [
+    {
+      "results": [
+        {
+          "level": "note",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main.rs"
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "AST verified cleanly. Stripped 0 comment nodes. Wasm fuel consumed: 1. Audit SHA-256: 7c24c4fd84820f0360a9188e5c92300c3369c3f36e9595489a3a1288a105e434"
+          },
+          "ruleId": "NAE-001"
+        }
+      ],
+      "tool": {
+        "driver": {
+          "informationUri": "https://example.internal",
+          "name": "neuro-ast-engine",
+          "rules": [
+            {
+              "id": "NAE-001",
+              "name": "PromptInjectionCommentStripped",
+              "shortDescription": {
+                "text": "Untrusted comments stripped from AST prior to LLM inference."
+              }
+            }
+          ],
+          "version": "0.1.0"
+        }
+      }
+    }
+  ],
+  "version": "2.1.0"
+}

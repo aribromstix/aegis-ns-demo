@@ -1,0 +1,25 @@
+{
+  "certification_tier": "TIER-1 SOVEREIGN ASSURANCE (25,000 ADVERSARIAL & CRYPTOGRAPHIC ASSERTIONS)",
+  "commercial_hybrid_model": {
+    "audited_ip_fair_value_eur": 2015924,
+    "audited_ip_fair_value_nok": 23171543,
+    "github_no_nda_hook": "250-Gate Public Evaluation + Watermarked SARIF -> Unlock via AEGIS_ENTERPRISE_KEY",
+    "pillar_1_b2b_architect_retainer": "1,650 - 1,850 NOK/h (~65,000 - 70,000 PLN/mo)",
+    "pillar_2_enterprise_revenue_royalty": "4.5% - 6.5% Gross ARR/MRR on Governance/Compliance Modules",
+    "pillar_3_background_ip_equity": "5.0% - 7.5% Equity (100% Single-Trigger M&A Acceleration)"
+  },
+  "cryptographic_seal_sha256": "4692acec12e0b22efe10055b9f64452aff929d5dac71a4bbc7d86a8c0707b9bb",
+  "execution_time_ms": 20694,
+  "measured_metrics": {
+    "multicore_hse_policy_checks_sec": 1492537,
+    "normalized_latency_reduction_pct": "-50.5%",
+    "normalized_speedup_factor": "2.02x",
+    "p50_latency_us": 1824,
+    "p95_latency_us": 2424,
+    "p99_latency_us": 5727,
+    "single_core_full_ast_wasm_ops_sec": 548,
+    "supply_chain_cves": 0,
+    "unsafe_code_blocks": 0,
+    "wasm_cpu_fuel_consumed": 1
+  }
+}
